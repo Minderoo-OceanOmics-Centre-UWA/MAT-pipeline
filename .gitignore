@@ -1,0 +1,7 @@
+# Your own data and results stay on your computer
+data/*.xlsx
+output/
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
