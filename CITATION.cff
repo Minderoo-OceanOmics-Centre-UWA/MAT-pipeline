@@ -6,8 +6,8 @@ authors:
     affiliation: "Minderoo OceanOmics Centre at UWA, The University of Western Australia"
     # orcid: "https://orcid.org/0009-0005-0565-2328"
 title: "Multi-Assay Toolkit (MAT): convert multi-assay FAIRe eDNA data into an OBIS-ready Darwin Core Archive"
-version: 1.0.0
-date-released: 2026-10-11
+version: 2.1.3
+date-released: 2026-12-04
 url: "https://github.com/Minderoo-OceanOmics-Centre-UWA/MAT-pipeline"
 repository-code: "https://github.com/Minderoo-OceanOmics-Centre-UWA/MAT-pipeline"
 license: MIT
