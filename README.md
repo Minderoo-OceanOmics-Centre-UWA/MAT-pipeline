@@ -77,8 +77,14 @@ as the Event core, and each Occurrence and DNA Derived Data file as an extension
 - Each FAIRe workbook has the sheets `projectMetadata`, `sampleMetadata`, `experimentRunMetadata`,
   `taxaFinal` and `otuFinal`. `sampleMetadata`, `experimentRunMetadata` and `taxaFinal` have a
   three-row header (requirement level, section, column names); `read_faire_sheet()` handles this.
-- All assay files of one publication must describe the same samples, and must all use the same
-  reference database (all curated-database or all NCBI nt files).
+- The assay files of one publication should describe the same set of physical samples, and must all
+  use the same reference database (all curated-database or all NCBI nt files).
+- Samples missing from an assay (a sample that failed, ran out or was discarded) stop script 01 by
+  default, because they are usually a typo or the wrong file. If they are expected, call
+  `build_event_core(..., allow_uneven_samples = TRUE)`: the Event core is built from every sample in
+  any file, and each affected sample's `eventRemarks` says which assays it was and wasn't analysed
+  with. Missing samples are never filled with zero reads, which would claim "not detected".
+  Duplicate sample names, or shared samples whose details differ between files, always stop the build.
 - Names are matched to WoRMS, the register OBIS uses. For freshwater or terrestrial data the
   taxonomy step (`R/worms_match.R`) would need another reference, such as the GBIF Backbone.
 
