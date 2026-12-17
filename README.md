@@ -90,7 +90,8 @@ as the Event core, and each Occurrence and DNA Derived Data file as an extension
 
 ## Licence and citation
 
-MIT licence (see `LICENSE`). Please cite:
+The code in this repository is open source under the MIT licence (see `LICENSE`). The MAT website that runs
+this pipeline online is operated by the Minderoo OceanOmics Centre at UWA and is not part of this repository. Please cite:
 
 > Dissanayaka, A. (2026). Multi-Assay Toolkit (MAT): convert multi-assay FAIRe eDNA data into an
 > OBIS-ready Darwin Core Archive. Minderoo OceanOmics Centre at UWA.
