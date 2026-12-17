@@ -4,7 +4,7 @@ authors:
   - family-names: "Dissanayaka"
     given-names: "Anushka"
     affiliation: "Minderoo OceanOmics Centre at UWA, The University of Western Australia"
-    # orcid: "https://orcid.org/0009-0005-0565-2328"
+    orcid: "https://orcid.org/0009-0005-0565-2328"
 title: "Multi-Assay Toolkit (MAT): convert multi-assay FAIRe eDNA data into an OBIS-ready Darwin Core Archive"
 type: software
 abstract: >-
